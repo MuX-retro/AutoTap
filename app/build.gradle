@@ -1,0 +1,25 @@
+plugins {
+    id 'com.android.application'
+}
+android {
+    namespace 'com.autotap'
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.autotap"
+        minSdk 30
+        targetSdk 34
+        versionCode 9
+        versionName "9.0"
+    }
+    androidResources {
+        noCompress 'onnx'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.17.3'
+}
